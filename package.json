@@ -1,0 +1,13 @@
+
+{
+  "name": "devops-automation-project",
+  "version": "1.0.0",
+  "description": "Node.js application for DevOps CI/CD automation",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
